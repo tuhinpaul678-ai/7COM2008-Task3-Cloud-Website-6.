@@ -1,0 +1,62 @@
+cat > ~/7COM2008/Task3/index.html <<'EOF'
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Cloud Networking</title>
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            margin: 0;
+            background: #f3f5f8;
+            color: #222;
+        }
+        header {
+            background: #17365d;
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+        }
+        main {
+            max-width: 850px;
+            margin: 35px auto;
+            padding: 25px;
+            background: white;
+            border-radius: 8px;
+        }
+        h2 { color: #17365d; }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>University Cloud Networking</h1>
+        <p>Wireless, Mobile and Cloud Networking</p>
+    </header>
+
+    <main>
+        <h2>Welcome to the Cloud Networking Project</h2>
+        <p>This website demonstrates a static website hosted on Render.com
+        and accessed through a Mininet network.</p>
+
+        <h2>Project Information</h2>
+        <p>The network contains three interconnected Open vSwitch switches
+        and two hosts. Host H1 uses Network Address Translation (NAT)
+        to access external internet services.</p>
+
+        <h2>Cloud Hosting</h2>
+        <p>The website source code is maintained in GitHub and deployed
+        using Render static site hosting.</p>
+    </main>
+
+    <footer>
+        <p>Wireless Mobile and Cloud Networking | 2026</p>
+    </footer>
+</body>
+</html>
+EOF
